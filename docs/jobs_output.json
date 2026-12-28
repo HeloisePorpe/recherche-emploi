@@ -13,7 +13,9 @@
     "telework_days": 5,
     "in_france": true,
     "contract_type": "CDI",
-    "flags": [],
+    "flags": [
+      "Annonce ancienne (76 j)"
+    ],
     "info_flags": [],
     "score": 8,
     "score_reasons": [
@@ -21,7 +23,7 @@
       "Signaux CRM lifecycle (email / segmentation / campagne)",
       "Télétravail 5j/sem"
     ],
-    "recommendation": "à_postuler",
-    "recommendation_reason": "Profil correspondant, aucun signal à vérifier (100 % télétravail France, score 8/10)"
+    "recommendation": "à_revoir",
+    "recommendation_reason": "À vérifier : Annonce ancienne (76 j)"
   }
 ]
