@@ -14,7 +14,7 @@
     "in_france": true,
     "contract_type": "CDI",
     "flags": [
-      "Annonce ancienne (79 j)"
+      "Annonce ancienne (80 j)"
     ],
     "info_flags": [],
     "score": 8,
@@ -24,6 +24,6 @@
       "Télétravail 5j/sem"
     ],
     "recommendation": "à_revoir",
-    "recommendation_reason": "À vérifier : Annonce ancienne (79 j)"
+    "recommendation_reason": "À vérifier : Annonce ancienne (80 j)"
   }
 ]
